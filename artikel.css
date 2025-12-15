@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mengenal Perubahan Iklim</title>
+    <link rel="stylesheet" href="style_artikel.css">
+</head>
+<body>
+
+    <h1>Mengenal Perubahan Iklim</h1>
+
+    <!-- Gambar Gunung Merapi -->
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Merapi_in_2010.jpg/640px-Merapi_in_2010.jpg" 
+         alt="Gunung Merapi" class="gambar-artikel">
+
+    <p>Perubahan iklim merupakan fenomena perubahan suhu dan pola cuaca yang terjadi dalam jangka panjang di bumi.</p>
+
+    <p>Banyak faktor yang mempengaruhi perubahan iklim, termasuk aktivitas manusia yang meningkatkan gas rumah kaca.</p>
+
+    <h2>Dampak Perubahan Iklim</h2>
+
+    <p class="dampak-penting">
+        Perubahan iklim dapat menyebabkan cuaca ekstrem, mencairnya es di kutub, dan kenaikan permukaan air laut
+        yang mengancam kehidupan manusia.
+    </p>
+
+    <p>
+        Selain itu, perubahan iklim juga mempengaruhi pertanian, kesehatan, serta ekosistem alami.
+    </p>
+
+    <div id="penutup-artikel">
+        <p><i>Kesimpulan:</i> Perubahan iklim adalah isu penting yang perlu segera ditangani secara global.</p>
+        <a href="https://www.un.org/en/climatechange" target="_blank">Sumber informasi lengkap</a>
+    </div>
+
+</body>
+</html>

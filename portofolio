@@ -1,0 +1,51 @@
+DOCTYPE html>
+<html>
+<head>
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="portfolio_style.css">
+</head>
+<body>
+
+    <div id="header">
+        <h1>Syifa Kirana Putri</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Projects</a>
+            <a href="#">Contact</a>
+        </nav>
+    </div>
+
+    <section class="hero-area">
+        <h2>Selamat Datang di Portfolio Saya</h2>
+        <p>Ini adalah halaman portfolio sederhana yang menampilkan beberapa proyek saya.</p>
+    </section>
+
+    <section class="projects-grid">
+
+        <div class="project-item">
+            <h3>Project 1</h3>
+            <p>Deskripsi singkat tentang project pertama.</p>
+            <img src="project1.jpg" alt="Project 1">
+        </div>
+
+        <div class="project-item">
+            <h3>Project 2</h3>
+            <p>Deskripsi singkat tentang project kedua.</p>
+            <img src="project2.jpg" alt="Project 2">
+        </div>
+
+        <div class="project-item">
+            <h3>Project 3</h3>
+            <p>Deskripsi singkat tentang project ketiga.</p>
+            <img src="project3.jpg" alt="Project 3">
+        </div>
+
+    </section>
+
+    <footer id="main-footer">
+        <p>&copy; 2025 Syifa Kirana Putri</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Produk Unggulan</title>
+    <link rel="stylesheet" href="produk_style.css">
+</head>
+<body>
+
+    <h1>Daftar Produk Unggulan</h1>
+
+    <!-- PRODUK 1 -->
+    <div class="product-card">
+        <h2>Smartphone X</h2>
+        <p>Smartphone dengan kamera 108MP, baterai tahan lama, dan layar AMOLED.</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Honor_Smartphone.jpg/480px-Honor_Smartphone.jpg" 
+             alt="Smartphone X">
+        <button>Beli Sekarang</button>
+    </div>
+
+    <!-- PRODUK 2 -->
+    <div class="product-card">
+        <h2>Laptop Pro</h2>
+        <p>Laptop kinerja tinggi untuk pekerjaan berat dan multitasking.</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Laptop_vector.svg/640px-Laptop_vector.svg.png" 
+             alt="Laptop Pro">
+        <button>Beli Sekarang</button>
+    </div>
+
+    <!-- PRODUK 3 -->
+    <div class="product-card">
+        <h2>Smartwatch Lite</h2>
+        <p>Jam tangan pintar ringan dengan fitur kesehatan lengkap.</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Smartwatch_logo.png/480px-Smartwatch_logo.png" 
+             alt="Smartwatch Lite">
+        <button>Beli Sekarang</button>
+    </div>
+
+</body>
+</html>

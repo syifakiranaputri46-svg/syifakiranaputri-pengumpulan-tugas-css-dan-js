@@ -1,0 +1,39 @@
+const commentInput = document.getElementById('commentInput');
+const submitComment = document.getElementById('submitComment');
+const commentList = document.getElementById('commentList');
+const errorComment = document.getElementById('errorComment');
+
+submitComment.addEventListener('click', function () {
+  // Bersihkan pesan error
+  errorComment.textContent = '';
+
+  const komentar = commentInput.value.trim();
+
+  // Validasi
+  if (komentar === '' || komentar.length < 5) {
+    errorComment.textContent = 'Komentar minimal 5 karakter dan tidak boleh kosong.';
+    return;
+  }
+
+  // Buat div komentar
+  const commentItem = document.createElement('div');
+  commentItem.className = 'comment-item';
+
+  // Teks komentar
+  const p = document.createElement('p');
+  p.textContent = komentar;
+
+  // Tombol hapus (opsional)
+  const btnHapus = document.createElement('button');
+  btnHapus.textContent = 'Hapus';
+  btnHapus.addEventListener('click', function () {
+    commentList.removeChild(commentItem);
+  });
+
+  commentItem.appendChild(p);
+  commentItem.appendChild(btnHapus);
+  commentList.appendChild(commentItem);
+
+  // Kosongkan textarea
+  commentInput.value = '';
+});

@@ -1,0 +1,31 @@
+h1 {
+    color: darkgreen;
+    text-align: center;
+}
+
+p {
+    font-size: 16px;
+    color: #333;
+}
+
+.sub-judul {
+    color: darkblue;
+    font-style: italic;
+}
+
+.highlight {
+    background-color: yellow;
+    padding: 5px;
+}
+
+#info-penting {
+    background-color: lightgray;
+    padding: 10px;
+    margin-top: 15px;
+}
+
+#info-penting a {
+    color: red;
+    text-decoration: none;
+    font-weight: bold;
+}

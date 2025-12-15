@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profil Saya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Profil Saya</h1>
+
+    <p>Nama: SYIFA KIRANA PUTRI</p>
+    <p>Hobi: Bermain,membaca buku.</p>
+    <p>Deskripsi: Saya adalah seorang pelajar yang sedang belajar HTML dan CSS untuk membuat halaman web pribadi.</p>
+
+    <button>Hubungi Saya</button>
+
+</body>
+</html>
